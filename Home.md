@@ -1,4 +1,4 @@
-[Introduction](#_Toc123310169)
+[Introduction](#introduction)
 
 [Installation de Node.js](#_Toc123310170)
 
