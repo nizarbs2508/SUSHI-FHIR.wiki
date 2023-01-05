@@ -1,0 +1,11 @@
+An **Alias** est un moyen de définir un raccourci pour une URL ou un OID. Par exemple, dans la définition de l'ensemble de valeurs ci-dessus, nous aurions pu définir un **Alias** pour faciliter le référencement de l' <http://snomed.info/sct> URL, comme indiqué ci-dessous. Les alias sont classiquement définis en haut du fichier.
+
+On ajoute cette ligne en haut du fichier FishPatient.fsh :
+
+|Alias:   SCT = <http://snomed.info/sct>|
+| :- |
+
+puis on remplace la dernière ligne de FishSpeciesValueSet par :
+
+|\* codes from system SCT where concept is-a #90580008  "Fish (organism)"|
+| :- |
