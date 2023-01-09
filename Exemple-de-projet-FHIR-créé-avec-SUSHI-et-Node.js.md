@@ -17,3 +17,6 @@
 
 ## Page Table of Contents
 ![](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/Image9.png)
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/%C3%89tendre-le-profil-du-Veterinarian)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Conclusion)
