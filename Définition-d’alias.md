@@ -9,3 +9,7 @@ puis on remplace la dernière ligne de FishSpeciesValueSet par :
 
 |\* codes from system SCT where concept is-a #90580008  "Fish (organism)"|
 | :- |
+
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/D%C3%A9finition-de-Value-Set-pour-les-esp%C3%A8ces-poissons)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Cr%C3%A9ation-d%E2%80%99une-instance-de-FishPatient)
