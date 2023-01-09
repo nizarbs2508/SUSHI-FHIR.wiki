@@ -6,3 +6,6 @@ FHIR est conçu pour être utilisé aussi bien en médecine vétérinaire qu'hum
 | :- |
 
 - Les règles commencent par \*. FSH exprime la cardinalité comme, {min}..{max}, identique à FHIR.
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/G%C3%A9n%C3%A9ration-de-l%E2%80%99IG)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Cr%C3%A9ation-d%E2%80%99extension-pour-FishPatient)
