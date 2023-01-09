@@ -8,3 +8,6 @@ Inclure après les informations suivantes sur « **Shorty »** dans l'instance
 - En cas de besoin d'aide pour cela, on peut se référer à la section **Définition des instances** de la spécification et on peut aussi consulter les fichiers FSH dans le répertoire **FishExampleComplete**.
 
 Il faut exécuter à nouveau SUSHI et régénérez l'IG.
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/D%C3%A9finition-d%E2%80%99alias)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/%C3%89tendre-le-profil-du-Veterinarian)
