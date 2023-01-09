@@ -12,7 +12,9 @@ Lors de l'exécution de SUSHI, il y aura une série de messages d'information. U
 
 
 
-Les fichiers générés par SUSHI se trouvent dans le répertoire FishExample/fsh-generated . Il faut vérifier aussi que le sous-répertoire FishExample/fsh-generated/resources contient deux StructureDefinitions générées et une ImplementationGuide générée.
+Les fichiers générés par SUSHI se trouvent dans le répertoire FishExample/fsh-generated.   
+  
+Il faut vérifier aussi que le sous-répertoire FishExample/fsh-generated/resources contient deux StructureDefinitions générées et une ImplementationGuide générée.
 
 
 [![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/T%C3%A9l%C3%A9chargement-d%E2%80%99un-exemple-de-projet-FSH%C2%A0:-squelette-%C3%A0-suivre)
