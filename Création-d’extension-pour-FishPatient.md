@@ -13,3 +13,7 @@ Pour définir l' **FishSpecies** extension, il faut ajouter les lignes suivantes
 | :- |
 
 On exécute à nouveau SUSHI ( sushi .). Le nombre d'extensions devrait maintenant être 1.
+
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/D%C3%A9finition-des-cardinalit%C3%A9s-dans-un-profil)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/D%C3%A9finition-de-Value-Set-pour-les-esp%C3%A8ces-poissons)
