@@ -25,3 +25,5 @@
 [Exemple de projet FHIR créé avec SUSHI et Node.js](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Exemple-de-projet-FHIR-cr%C3%A9%C3%A9-avec-SUSHI-et-Node.js)
 
 [Conclusion](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Conclusion)
+
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Introduction)
