@@ -11,3 +11,6 @@ Pour définir « FishSpeciesValueSet », on ajoute les lignes suivantes au mê
 | :- |
 
 Il faut après exécuter à nouveau SUSHI. Le nombre de ValueSets devrait maintenant être 1. Générer l'IG en exécutant **\_genonce** à nouveau. Il faut au final ouvrir le fichier **/FishExample/output/index.html** pour voir l'IG résultant.
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Cr%C3%A9ation-d%E2%80%99extension-pour-FishPatient)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/D%C3%A9finition-d%E2%80%99alias)
