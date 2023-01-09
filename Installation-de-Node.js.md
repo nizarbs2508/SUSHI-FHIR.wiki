@@ -3,3 +3,6 @@ SUSHI nécessite Node.js. Pour installer Node.js, rendez-vous sur <https://nodej
 |$ node --version|
 | :- |
 |$ npm --version|
+
+[![precedent.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/left.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Introduction)
+[![suivant.png](https://github.com/nizarbs2508/SUSHI-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/SUSHI-FHIR/wiki/Installation-de-SUSHI)
