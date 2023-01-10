@@ -1,2 +1,1 @@
-Classification : public  
-1
+Classification : public
